@@ -3,17 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+rel="stylesheet">
     <meta name="description" content="Portfolio of a Software Engineering student at Addis Ababa Science and Technology University.">
     <meta name="keywords" content="Software Engineering, Portfolio, Web Development, Python, React, HTML">
     <meta name="author" content="Software Engineering Student">
-
+<link rel="stylesheet" href="css/style.css">
     <title>My Portfolio</title>
-    <button type="button"
-onclick="document.getElementById('hireDialog').showModal()">
-    Hire Me
-</button>
-
+<div class="hire-container">
+    <a href="#contact" class="hire-btn">Hire Me</a>
+</div>
 <dialog id="hireDialog">
 
     <h2>Let's Work Together!</h2>
@@ -36,10 +36,16 @@ onclick="document.getElementById('hireDialog').showModal()">
 <body>
 
     <header>
-        <h1>My Portfolio</h1>
+    <div class="profile-container">
+        <img src="images/profile.jpg"
+             alt="My profile picture"
+             id="profile">
 
-        <p>Software Engineering Student | Aspiring Developer</p>
-
+        <div class="profile-info">
+            <h1>INEB HUSSEN</h1>
+            <p>Software Engineering Student</p>
+        </div>
+    </div>
         <nav>
             <a href="#about">About</a> |
             <a href="#skills">Skills</a> |

@@ -1,0 +1,65 @@
+/* ==========================================
+   Portfolio stylesheet —INEB
+   ========================================== */
+
+/* ---------- Base ---------- */
+html{
+    font-size: 16px;
+}
+body {
+    background-color: #f4f6f9;
+    color: #22313f;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+h2 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+h3 {
+    color: hsl(212, 69%, 39%);
+    font-size: 1.25rem;
+}
+a {
+    color: #1f5fa8;
+    text-decoration: none;
+}
+blockquote {
+    font-size: 1.2em;
+    font-style: italic;
+}
+mark {
+    background-color: rgba(245, 166, 35, 0.35);
+}
+code, pre {
+    font-family: 'Courier New', monospace;
+}
+.profile-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#profile {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-info h1 {
+    margin-bottom: 5px;
+}
+.hire-container {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
